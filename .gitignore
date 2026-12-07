@@ -1,0 +1,12 @@
+node_modules/
+auth_info/
+cookies/
+.env
+.env.*
+!.env.example
+*.log
+*.pid
+tmp/
+.DS_Store
+.venv/
+__pycache__/
